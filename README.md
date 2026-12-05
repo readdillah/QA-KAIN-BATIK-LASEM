@@ -78,3 +78,32 @@ Pengujian dilakukan dari sisi pengguna untuk memastikan fungsi website berjalan 
 Proyek QA Kain Batik Tulis Lasem dilaksanakan untuk mengevaluasi kualitas website melalui pengujian manual dan otomatis. Seluruh hasil pengujian akan didokumentasikan dalam repository GitHub sebagai bukti pelaksanaan kegiatan.
 
 **Catatan:** Status tahapan harus diperbarui berdasarkan hasil pekerjaan dan bukti pengujian yang benar-benar sudah tersedia.
+
+---
+
+## 📌 EVALUASI DAN TINDAK LANJUT PROYEK
+
+### 1. Evaluasi Progres
+
+Berdasarkan tahapan yang telah direncanakan, proyek QA Kain Batik Tulis Lasem telah menyelesaikan tahap analisis aplikasi dan memiliki dokumen Test Plan sebagai pedoman pelaksanaan pengujian.
+
+Saat ini, kegiatan difokuskan pada pelaksanaan pengujian manual, meliputi Black-box, White-box, dan Grey-box, serta pengujian non-fungsional. Dokumentasi hasil pengujian dan pencatatan defect juga menjadi bagian penting dalam proses evaluasi kualitas website.
+
+### 2. Rencana Tindak Lanjut
+
+Beberapa kegiatan yang menjadi prioritas penyelesaian proyek adalah:
+
+1. Melanjutkan pengujian manual berdasarkan test case yang telah disusun.
+2. Melakukan pengujian non-fungsional untuk mengevaluasi performa, responsivitas, dan kompatibilitas website.
+3. Mengumpulkan serta mendokumentasikan defect berdasarkan hasil pengujian aktual.
+4. Melaksanakan wawancara dengan QA profesional sebagai bahan pendukung evaluasi.
+5. Melengkapi justifikasi metode pengujian menggunakan jurnal ilmiah terakreditasi SINTA 1–3.
+6. Mengintegrasikan seluruh hasil pengujian ke dalam laporan akhir.
+
+### 3. Kesimpulan Sementara
+
+Proyek pengujian kualitas website Kain Batik Tulis Lasem telah memasuki tahap pelaksanaan dan evaluasi. Melalui kombinasi pengujian manual dan otomatis, diharapkan dapat diperoleh gambaran mengenai kualitas, fungsionalitas, serta kendala yang mungkin ditemukan pada website.
+
+Seluruh proses pengujian akan didukung dengan test case, bukti dokumentasi, dan laporan defect agar hasil evaluasi dapat dipertanggungjawabkan secara akademis.
+
+**Target akhir:** Menghasilkan dokumentasi pengujian perangkat lunak yang sistematis, terukur, dan sesuai dengan tahapan Software Quality Assurance (QA).
