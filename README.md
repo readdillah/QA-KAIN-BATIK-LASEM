@@ -1,82 +1,80 @@
 # QA Kain Batik Tulis Lasem — Analisis dan Pengujian Website
 
-Dokumentasi tugas kelompok mata kuliah **Testing & QA Perangkat Lunak**: pengujian manual (black-box, white-box, grey-box) dan otomatis terhadap website UMKM **Kain Batik Tulis Lasem**, mengacu pada standar ISO/IEC/IEEE terbitan 2022–2026.
+## 📊 DASHBOARD PROYEK
 
-> **Anggota baru/belum terbiasa GitHub & QA?** Mulai dari [Panduan Kerja Anggota](00-admin/PANDUAN-ANGGOTA.md), lalu lihat [jadwal hari ini](00-admin/jadwal.md).
-
-## Status proyek
-
-- [x] Objek uji ditetapkan: https://kainbatiktulislasem.com/
-- [x] Dokumen objek sebelumnya (Keke Craft) dipindah ke [`arsip/`](arsip/)
-- [ ] Ringkasan standar dan jurnal SINTA 1–3
-- [ ] Test plan
-- [ ] Desain dan eksekusi test case manual (black-box, white-box, grey-box)
-- [ ] Automated testing
-- [ ] Defect report
-- [ ] Wawancara QA profesional (pengalaman ≥ 3 tahun)
-- [ ] Laporan akhir
-
-## Objek uji
-
-| Item | Keterangan |
+| Informasi | Keterangan |
 |---|---|
-| Nama | Kain Batik Tulis Lasem (UMKM batik tulis, Rembang, Jawa Tengah) |
-| URL | https://kainbatiktulislasem.com/ |
-| Jenis | Toko online milik UMKM — katalog, member, keranjang, checkout, konfirmasi pembayaran manual |
-| Fitur yang diuji | Registrasi member, login & lupa password, katalog & pencarian, keranjang, cek ongkir, checkout |
-| Platform (teramati) | WordPress 6.8.13 dengan tema e-commerce komersial |
-| Alasan pemilihan | Website live milik pihak lain, skala UMKM, dapat diinteraksikan langsung (daftar, login, transaksi) |
+| Nama Proyek | QA Kain Batik Tulis Lasem |
+| Objek Pengujian | Website Kain Batik Tulis Lasem |
+| Website | https://kainbatiktulislasem.com/ |
+| Kelompok | 8 |
+| Mata Kuliah | Testing & QA Perangkat Lunak |
+| Program Studi | Teknik Informatika |
+| Universitas | Universitas Pamulang |
+| Status Proyek | Dalam Proses |
 
-## Anggota Kelompok 8
+### Ringkasan Progres Pengujian
 
-| No | Nama | NIM | Peran |
-|:-:|---|---|---|
-| 1 | Ridwan Abdillah | 231011400151 | Ketua · test plan · white-box · integrasi laporan |
-| 2 | Rayhan Numa Shaquille Then | 231011400156 | Black-box manual |
-| 3 | Saviola Dwi Saputra | 231011400200 | Grey-box · non-fungsional · defect log · wawancara |
-| 4 | Zulkifli | 231011401781 | Automated testing · koordinasi jurnal |
+| No | Tahapan Pengujian | Status |
+|---|---|---|
+| 1 | Analisis Aplikasi | Selesai |
+| 2 | Standar dan Referensi ISO | Dalam Proses |
+| 3 | Test Plan | Dokumen Tersedia |
+| 4 | Manual Testing Black-box | Dalam Proses |
+| 5 | Manual Testing White-box | Dalam Proses |
+| 6 | Manual Testing Grey-box | Dalam Proses |
+| 7 | Pengujian Non-fungsional | Dalam Proses |
+| 8 | Automated Testing | Dalam Proses |
+| 9 | Defect Report | Dalam Proses |
+| 10 | Wawancara QA Profesional | Belum Selesai |
+| 11 | Justifikasi Jurnal SINTA 1–3 | Dalam Proses |
+| 12 | Laporan Akhir | Belum Selesai |
 
-| Keterangan | Informasi |
+### Pembagian Tugas Anggota
+
+| No | Nama | NIM | Tanggung Jawab |
+|---|---|---|---|
+| 1 | Ridwan Abdillah | 231011400151 | Ketua, Test Plan, White-box, Integrasi Laporan |
+| 2 | Rayhan Numa Shaquille Then | 231011400156 | Black-box Manual Testing |
+| 3 | Saviola Dwi Saputra | 231011400200 | Grey-box, Non-fungsional, Defect Report, Wawancara |
+| 4 | Zulkifli | 231011401781 | Automated Testing dan Koordinasi Jurnal |
+
+### Fokus Pengujian Black-box
+
+Pengujian dilakukan dari sisi pengguna untuk memastikan fungsi website berjalan sesuai kebutuhan.
+
+| Kode | Fitur yang Diuji |
 |---|---|
-| Kelas / Ruang | V.714 |
-| Program Studi | Teknik Informatika, Fakultas Ilmu Komputer |
-| Perguruan Tinggi | Universitas Pamulang |
-| Dosen Pengampu | Asep Erlan Maulana, S.Kom., M.Kom. |
+| BB-001 | Registrasi Member |
+| BB-002 | Login Pengguna |
+| BB-003 | Lupa Password |
+| BB-004 | Katalog Produk |
+| BB-005 | Pencarian Produk |
+| BB-006 | Detail Produk |
+| BB-007 | Keranjang Belanja |
+| BB-008 | Perhitungan Total Belanja |
+| BB-009 | Cek Ongkos Kirim |
+| BB-010 | Checkout |
 
-## Standar acuan (2022–2026)
+### Navigasi Dokumentasi
 
-| Standar | Peran |
+| Folder | Keterangan |
 |---|---|
-| ISO/IEC/IEEE 29119-1:2022 | Konsep umum, level dan jenis pengujian |
-| ISO/IEC 25010:2023 | Model kualitas produk sebagai dasar karakteristik yang diuji |
-| ISO/IEC 25040:2024 | Kerangka proses evaluasi kualitas |
-| ISO/IEC/IEEE 29119-5:2024 | Keyword-driven testing sebagai dasar pengujian otomatis |
+| [00-admin](00-admin/) | Administrasi dan pembagian tugas |
+| [01-analisis-aplikasi](01-analisis-aplikasi/) | Analisis aplikasi |
+| [02-standar-referensi](02-standar-referensi/) | Referensi standar pengujian |
+| [03-test-plan](03-test-plan/) | Rencana pengujian |
+| [04-manual-testing](04-manual-testing/) | Pengujian manual |
+| [05-automated-testing](05-automated-testing/) | Pengujian otomatis |
+| [06-defect-report](06-defect-report/) | Laporan kesalahan |
+| [07-wawancara](07-wawancara/) | Dokumentasi wawancara |
+| [08-justifikasi-jurnal](08-justifikasi-jurnal/) | Referensi jurnal ilmiah |
+| [09-laporan-akhir](09-laporan-akhir/) | Laporan akhir |
 
-## Struktur repositori
+---
 
-| Folder | Isi |
-|---|---|
-| [`00-admin/`](00-admin/) | Anggota, [jadwal kerja](00-admin/jadwal.md), [panduan anggota](00-admin/PANDUAN-ANGGOTA.md), notulen, refleksi |
-| [`01-analisis-aplikasi/`](01-analisis-aplikasi/) | Profil objek, alur pengguna, stack, requirement |
-| [`02-standar-referensi/`](02-standar-referensi/) | Ringkasan standar ISO/IEC/IEEE |
-| [`03-test-plan/`](03-test-plan/) | Rencana pengujian |
-| [`04-manual-testing/`](04-manual-testing/) | Black-box, white-box, grey-box, non-fungsional |
-| [`05-automated-testing/`](05-automated-testing/) | Skrip dan hasil pengujian otomatis |
-| [`06-defect-report/`](06-defect-report/) | Log dan ringkasan defect |
-| [`07-wawancara/`](07-wawancara/) | Pedoman, transkrip, dan analisis wawancara |
-| [`08-justifikasi-jurnal/`](08-justifikasi-jurnal/) | Jurnal SINTA 1–3 dan alasan pemilihan metode |
-| [`09-laporan-akhir/`](09-laporan-akhir/) | Laporan akhir dan lampiran |
-| [`arsip/`](arsip/) | Dokumen objek uji sebelumnya |
+## STATUS PROYEK
 
-## Batasan pengujian
+Proyek QA Kain Batik Tulis Lasem dilaksanakan untuk mengevaluasi kualitas website melalui pengujian manual dan otomatis. Seluruh hasil pengujian akan didokumentasikan dalam repository GitHub sebagai bukti pelaksanaan kegiatan.
 
-Website ini adalah sistem produksi milik UMKM. Pengujian dibatasi pada aktivitas yang wajar dilakukan pengunjung:
-
-- Satu akun uji per penguji; data dummy, bukan data pribadi pihak lain.
-- Checkout dijalankan sampai **sebelum** konfirmasi akhir; tidak membuat pesanan palsu berulang.
-- Tidak ada uji beban, scan keamanan aktif, maupun upaya melewati captcha.
-- Pengujian otomatis memakai jeda antar aksi dan dijalankan manual, tidak terjadwal.
-
-## Kontribusi
-
-Aturan commit, branch, dan pull request ada di [`CONTRIBUTING.md`](CONTRIBUTING.md). Cara mengerjakan lewat browser tanpa install Git ada di [Panduan Kerja Anggota](00-admin/PANDUAN-ANGGOTA.md#3-cara-kerja-di-github-lewat-browser).
+**Catatan:** Status tahapan harus diperbarui berdasarkan hasil pekerjaan dan bukti pengujian yang benar-benar sudah tersedia.
