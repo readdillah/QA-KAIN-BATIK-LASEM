@@ -41,20 +41,21 @@
 
 ### Fokus Pengujian Black-box
 
-Pengujian dilakukan dari sisi pengguna untuk memastikan fungsi website berjalan sesuai kebutuhan.
+Pengujian dilakukan dari sisi pengguna untuk memastikan fungsi website berjalan sesuai kebutuhan. ID mengikuti [test case Rayhan](04-manual-testing/blackbox/test-cases-rayhan.md); hasilnya di [hasil observasi black-box](04-manual-testing/blackbox/hasil-observasi-pasif.md).
 
-| Kode | Fitur yang Diuji |
-|---|---|
-| BB-001 | Registrasi Member |
-| BB-002 | Login Pengguna |
-| BB-003 | Lupa Password |
-| BB-004 | Katalog Produk |
-| BB-005 | Pencarian Produk |
-| BB-006 | Detail Produk |
-| BB-007 | Keranjang Belanja |
-| BB-008 | Perhitungan Total Belanja |
-| BB-009 | Cek Ongkos Kirim |
-| BB-010 | Checkout |
+| Kode | Fitur yang Diuji | Status |
+|---|---|---|
+| BB-001 | Katalog Produk | Pass |
+| BB-002 | Pencarian Produk (valid dan tidak ditemukan) | Pass |
+| BB-003 | Detail Produk | Partial |
+| BB-004 | Tambah ke Keranjang | Fail? (perlu reproduksi) |
+| BB-005 – BB-006 | Ubah dan Hapus Item Keranjang | Blocked |
+| BB-007 | Registrasi Member | Not Run (CAPTCHA) |
+| BB-008 – BB-009 | Login Tidak Valid dan Validasi Form Kosong | Not Run |
+| BB-010 | Checkout | Not Run |
+| BB-011 – BB-012 | Halaman 404 dan Halaman Statis | Pass |
+| BB-013 | Jumlah Melebihi Stok | Fail |
+| BB-014 | Produk Stok Habis | Pass |
 
 ### Navigasi Dokumentasi
 
@@ -66,7 +67,7 @@ Pengujian dilakukan dari sisi pengguna untuk memastikan fungsi website berjalan 
 | [03-test-plan](03-test-plan/) | Rencana pengujian |
 | [04-manual-testing](04-manual-testing/) | Pengujian manual |
 | [05-automated-testing](05-automated-testing/) | Pengujian otomatis |
-| [06-defect-report](06-defect-report/) | Laporan kesalahan |
+| [06-defect-report](06-defect-report/) | Laporan kesalahan ([defect log](06-defect-report/defect-log.md)) |
 | [07-wawancara](07-wawancara/) | Dokumentasi wawancara |
 | [08-justifikasi-jurnal](08-justifikasi-jurnal/) | Referensi jurnal ilmiah |
 | [09-laporan-akhir](09-laporan-akhir/) | Laporan akhir |
@@ -83,27 +84,37 @@ Proyek QA Kain Batik Tulis Lasem dilaksanakan untuk mengevaluasi kualitas websit
 
 ## 📌 EVALUASI DAN TINDAK LANJUT PROYEK
 
-### 1. Evaluasi Progres
+### 1. Evaluasi Progres (per 12 Desember 2026)
 
-Berdasarkan tahapan yang telah direncanakan, proyek QA Kain Batik Tulis Lasem telah menyelesaikan tahap analisis aplikasi dan memiliki dokumen Test Plan sebagai pedoman pelaksanaan pengujian.
+Tahap analisis aplikasi dan ringkasan empat standar ISO telah selesai, dan Test Plan tersedia. Pengujian manual baru mencakup observasi pasif (halaman publik, struktur form, header respons, inventaris JavaScript) serta uji keranjang dan stok. Pengujian yang memerlukan pengiriman form, akun, CAPTCHA, atau transaksi belum dijalankan. Skrip otomasi sudah ditulis tetapi belum dieksekusi. Wawancara belum dilaksanakan.
 
-Saat ini, kegiatan difokuskan pada pelaksanaan pengujian manual, meliputi Black-box, White-box, dan Grey-box, serta pengujian non-fungsional. Dokumentasi hasil pengujian dan pencatatan defect juga menjadi bagian penting dalam proses evaluasi kualitas website.
+### 2. Temuan Sementara
 
-### 2. Rencana Tindak Lanjut
+Rincian lengkap ada di [defect log](06-defect-report/defect-log.md) (11 defect). Beberapa yang terpenting:
 
-Beberapa kegiatan yang menjadi prioritas penyelesaian proyek adalah:
+| ID | Temuan | Status verifikasi |
+|---|---|---|
+| DEF-010 | Keranjang tampil kosong setelah popup "berhasil ditambahkan" | Perlu direproduksi di browser biasa |
+| DEF-011 | Jumlah melebihi stok tidak dibatasi di tampilan | Validasi server belum diuji |
+| DEF-004 | Berat produk 3W0xx tertulis 0.5 gram, produk lain 500 gram | Terbaca dari halaman; dampak ongkir belum diuji |
+| DEF-003 | Versi PHP 7.4.33 terlihat pada header respons | Dasar dukungan versi perlu dikutip dari sumber resmi |
 
-1. Melanjutkan pengujian manual berdasarkan test case yang telah disusun.
-2. Melakukan pengujian non-fungsional untuk mengevaluasi performa, responsivitas, dan kompatibilitas website.
-3. Mengumpulkan serta mendokumentasikan defect berdasarkan hasil pengujian aktual.
-4. Melaksanakan wawancara dengan QA profesional sebagai bahan pendukung evaluasi.
-5. Melengkapi justifikasi metode pengujian menggunakan jurnal ilmiah terakreditasi SINTA 1–3.
-6. Mengintegrasikan seluruh hasil pengujian ke dalam laporan akhir.
+### 3. Rencana Tindak Lanjut
 
-### 3. Kesimpulan Sementara
+| No | Kegiatan | PJ |
+|---|---|---|
+| 1 | Reproduksi DEF-010 dan lanjutkan BB-005, BB-006 di browser biasa dengan screenshot | Rayhan |
+| 2 | Eksekusi registrasi, login, validasi form kosong, dan checkout sampai sebelum konfirmasi akhir, dengan data dummy | Rayhan |
+| 3 | Flow graph dan eksekusi basis path `add()`, `update()` pada jcart.js | Ridwan |
+| 4 | Uji grey-box: cookie sesi, request ongkir, validasi klien vs server (input wajar) | Saviola |
+| 5 | Lighthouse, uji Firefox, dan viewport mobile | Saviola |
+| 6 | Jalankan skrip Playwright (`npm test`) dan simpan hasil di `05-automated-testing/hasil/` | Zulkifli |
+| 7 | Wawancara QA profesional (min. 3 tahun), lalu isi transkrip yang disetujui narasumber | Saviola |
+| 8 | Justifikasi metode dengan jurnal SINTA 1–3 (cek peringkat langsung di portal SINTA) | Zulkifli, semua anggota |
+| 9 | Integrasi laporan akhir | Ridwan |
 
-Proyek pengujian kualitas website Kain Batik Tulis Lasem telah memasuki tahap pelaksanaan dan evaluasi. Melalui kombinasi pengujian manual dan otomatis, diharapkan dapat diperoleh gambaran mengenai kualitas, fungsionalitas, serta kendala yang mungkin ditemukan pada website.
+### 4. Kesimpulan Sementara
 
-Seluruh proses pengujian akan didukung dengan test case, bukti dokumentasi, dan laporan defect agar hasil evaluasi dapat dipertanggungjawabkan secara akademis.
+Kualitas website belum dapat disimpulkan secara menyeluruh karena sebagian besar alur transaksi belum teruji. Temuan awal menunjukkan masalah pada konsistensi data produk, batas stok, dan kemungkinan masalah keranjang. Kesimpulan akhir hanya akan ditulis dari test case yang sudah dieksekusi dan memiliki bukti.
 
 **Target akhir:** Menghasilkan dokumentasi pengujian perangkat lunak yang sistematis, terukur, dan sesuai dengan tahapan Software Quality Assurance (QA).
