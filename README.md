@@ -18,15 +18,15 @@
 | No | Tahapan Pengujian | Status |
 |---|---|---|
 | 1 | Analisis Aplikasi | Selesai |
-| 2 | Standar dan Referensi ISO | Dalam Proses |
+| 2 | Standar dan Referensi ISO | Selesai (4 standar dirangkum; tinggal review PJ) |
 | 3 | Test Plan | Dokumen Tersedia |
-| 4 | Manual Testing Black-box | Dalam Proses |
-| 5 | Manual Testing White-box | Dalam Proses |
-| 6 | Manual Testing Grey-box | Dalam Proses |
-| 7 | Pengujian Non-fungsional | Dalam Proses |
-| 8 | Automated Testing | Dalam Proses |
-| 9 | Defect Report | Dalam Proses |
-| 10 | Wawancara QA Profesional | Belum Selesai |
+| 4 | Manual Testing Black-box | Dalam Proses (15 skenario: 6 Pass, 2 Fail, 2 Blocked, 4 Not Run) |
+| 5 | Manual Testing White-box | Dalam Proses (inventaris JS selesai; eksekusi basis path belum) |
+| 6 | Manual Testing Grey-box | Dalam Proses (struktur form teramati; uji sesi belum) |
+| 7 | Pengujian Non-fungsional | Dalam Proses (observasi pasif selesai; Lighthouse dan Firefox belum) |
+| 8 | Automated Testing | Skrip siap, belum dijalankan |
+| 9 | Defect Report | Dalam Proses (11 defect tercatat) |
+| 10 | Wawancara QA Profesional | Pedoman siap; wawancara belum dilaksanakan |
 | 11 | Justifikasi Jurnal SINTA 1–3 | Dalam Proses |
 | 12 | Laporan Akhir | Belum Selesai |
 
