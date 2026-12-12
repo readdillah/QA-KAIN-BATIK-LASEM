@@ -20,12 +20,12 @@
 | 1 | Analisis Aplikasi | Selesai |
 | 2 | Standar dan Referensi ISO | Selesai (4 standar dirangkum; tinggal review PJ) |
 | 3 | Test Plan | Dokumen Tersedia |
-| 4 | Manual Testing Black-box | Dalam Proses (15 skenario: 6 Pass, 2 Fail, 2 Blocked, 4 Not Run) |
-| 5 | Manual Testing White-box | Dalam Proses (inventaris JS selesai; eksekusi basis path belum) |
+| 4 | Manual Testing Black-box | Dalam Proses (15 skenario: 7 Pass, 1 Partial, 2 Fail, 2 Blocked, 3 Not Run) |
+| 5 | Manual Testing White-box | Dalam Proses (inventaris JS dan flow graph add() selesai; 1 dari 3 basis path teruji) |
 | 6 | Manual Testing Grey-box | Dalam Proses (struktur form teramati; uji sesi belum) |
 | 7 | Pengujian Non-fungsional | Dalam Proses (observasi pasif selesai; Lighthouse dan Firefox belum) |
 | 8 | Automated Testing | Skrip siap, belum dijalankan |
-| 9 | Defect Report | Dalam Proses (11 defect tercatat) |
+| 9 | Defect Report | Dalam Proses (12 defect tercatat) |
 | 10 | Wawancara QA Profesional | Pedoman siap; wawancara belum dilaksanakan |
 | 11 | Justifikasi Jurnal SINTA 1–3 | Dalam Proses |
 | 12 | Laporan Akhir | Belum Selesai |
@@ -51,7 +51,8 @@ Pengujian dilakukan dari sisi pengguna untuk memastikan fungsi website berjalan 
 | BB-004 | Tambah ke Keranjang | Fail? (perlu reproduksi) |
 | BB-005 – BB-006 | Ubah dan Hapus Item Keranjang | Blocked |
 | BB-007 | Registrasi Member | Not Run (CAPTCHA) |
-| BB-008 – BB-009 | Login Tidak Valid dan Validasi Form Kosong | Not Run |
+| BB-008 | Login Tidak Valid | Not Run |
+| BB-009 | Validasi Form Kosong (form login) | Pass |
 | BB-010 | Checkout | Not Run |
 | BB-011 – BB-012 | Halaman 404 dan Halaman Statis | Pass |
 | BB-013 | Jumlah Melebihi Stok | Fail |
@@ -90,7 +91,7 @@ Tahap analisis aplikasi dan ringkasan empat standar ISO telah selesai, dan Test 
 
 ### 2. Temuan Sementara
 
-Rincian lengkap ada di [defect log](06-defect-report/defect-log.md) (11 defect). Beberapa yang terpenting:
+Rincian lengkap ada di [defect log](06-defect-report/defect-log.md) (12 defect). Beberapa yang terpenting:
 
 | ID | Temuan | Status verifikasi |
 |---|---|---|
@@ -105,7 +106,7 @@ Rincian lengkap ada di [defect log](06-defect-report/defect-log.md) (11 defect).
 |---|---|---|
 | 1 | Reproduksi DEF-010 dan lanjutkan BB-005, BB-006 di browser biasa dengan screenshot | Rayhan |
 | 2 | Eksekusi registrasi, login, validasi form kosong, dan checkout sampai sebelum konfirmasi akhir, dengan data dummy | Rayhan |
-| 3 | Flow graph dan eksekusi basis path `add()`, `update()` pada jcart.js | Ridwan |
+| 3 | Eksekusi sisa basis path jcart.js (lihat [jcart-flow-graph](04-manual-testing/whitebox/jcart-flow-graph.md)) setelah DEF-010 direproduksi | Ridwan |
 | 4 | Uji grey-box: cookie sesi, request ongkir, validasi klien vs server (input wajar) | Saviola |
 | 5 | Lighthouse, uji Firefox, dan viewport mobile | Saviola |
 | 6 | Jalankan skrip Playwright (`npm test`) dan simpan hasil di `05-automated-testing/hasil/` | Zulkifli |

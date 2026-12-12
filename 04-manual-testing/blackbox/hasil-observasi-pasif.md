@@ -15,7 +15,7 @@ Aturan: status hanya diisi bila ada bukti pengamatan. Pengujian yang perlu mengi
 | BB-006 | Hapus item keranjang | Terhalang karena keranjang tampil kosong (BB-004) | Blocked |
 | BB-007 | Registrasi data valid | Form ada (`/daftar`): nama depan/belakang, HP, email, password + konfirmasi, captcha, terms. Pengiriman tidak dilakukan: membuat akun di situs UMKM milik pihak lain dan terhalang CAPTCHA | Not Run / Blocked |
 | BB-008 | Login tidak valid | Form ada (`/login`: email, password, remember). Tidak dikirim | Not Run |
-| BB-009 | Validasi form kosong | Tidak dijalankan | Not Run |
+| BB-009 | Validasi form kosong | Form login dikirim kosong: muncul pesan "Silahkan masukkan alamat email" dan "Silahkan masukkan password", kolom password disorot merah, tanpa berpindah halaman. Bukti: `../bukti/BB-009-login-form-kosong.jpg` (hanya form login; registrasi dan checkout tidak dicoba) | Pass |
 | BB-010 | Checkout | Form checkout di `/cart` memuat alamat, kurir, email, captcha. Tidak dijalankan | Not Run |
 | BB-011 | Halaman 404 | `/halaman-tidak-ada-xyz` HTTP 404 dengan judul "Error 404 - Page not found" | Pass |
 | BB-012 | Halaman statis | `/cek-biaya-kirim`, `/cek-resi`, `/konfirmasi`, `/login`, `/daftar`, `/cart`, `/my-account` semuanya HTTP 200 | Pass |
@@ -23,4 +23,4 @@ Aturan: status hanya diisi bila ada bukti pengamatan. Pengujian yang perlu mengi
 | BB-013 | Jumlah melebihi stok | Produk 1w-007 berstok "Tersedia (1)": tombol + mengubah jumlah menjadi 2 tanpa pembatasan, lalu Add to Cart berhasil. Bukti: `../bukti/BB-013-*` | Fail (UI tidak membatasi) — lihat DEF-011 |
 | BB-014 | Produk stok habis | 1w-008: stok "Habis", tampil "OUT OF STOCK" dan pesan "Maaf, produk ini tidak tersedia.", tanpa tombol beli. Bukti: `../bukti/BB-014-*` | Pass |
 
-Ringkasan: 6 Pass, 1 Partial, 2 Fail/Fail?, 2 Blocked, 4 Not Run dari 15 skenario (BB-001–BB-014 plus BB-002b). Catatan: BB-004 diuji dengan Chrome yang dikendalikan otomatis; hasil final harus dikonfirmasi tester manusia. Test case Not Run harus dieksekusi manual (Rayhan) dengan screenshot, sesuai `test-cases-rayhan.md`.
+Ringkasan: 7 Pass, 1 Partial, 2 Fail (BB-004 masih perlu reproduksi), 2 Blocked, 3 Not Run dari 15 skenario (BB-001–BB-014 plus BB-002b). Catatan: BB-004 diuji dengan Chrome yang dikendalikan otomatis; hasil final harus dikonfirmasi tester manusia. Test case Not Run harus dieksekusi manual (Rayhan) dengan screenshot, sesuai `test-cases-rayhan.md`.

@@ -14,6 +14,7 @@ Format mengikuti `defect-report-template-saviola.md`. Semua entri berasal dari p
 | DEF-008 | Header keamanan dasar tidak ada | Beranda | HSTS, X-Content-Type-Options, X-Frame-Options, Referrer-Policy | Tidak terlihat pada respons; CSP hanya `upgrade-insecure-requests` | Low | P2 | Ulangi dengan satu sumber kedua (DevTools Network) |
 | DEF-009 | Respons katalog lambat pada satu sampel | `/katalog` | Waktu respons setara halaman lain (133–385 ms) | 2.253 ms | Low | P3 | Sampel tunggal, ukur ulang minimal 5 kali |
 | DEF-010 | Keranjang tampil kosong setelah "berhasil ditambahkan" | Produk 1w-007 → `/cart` | Item muncul di keranjang | Popup sukses, tetapi `/cart` kosong (Qty 0, Rp 0), 2 kali; PHPSESSID aktif | High (bila terbukti) | P1 | **Belum pasti**: diuji lewat Chrome otomatis; reproduksi di browser biasa |
-| DEF-011 | Jumlah melebihi stok tidak dibatasi di UI | Produk 1w-007 (stok 1) | Jumlah maksimum = stok | Tombol + menaikkan ke 2 dan Add to Cart sukses | Medium | P2 | Validasi server belum diuji |
+| DEF-011 | Jumlah melebihi stok tidak dibatasi di UI | Produk 1w-007 (stok 1) | Jumlah maksimum = stok | Tombol + menaikkan ke 2 dan Add to Cart sukses | Medium | P2 | Validasi server belum diuji; jcart.js hanya memeriksa nilai qty kosong/tidak (baris 141) |
+| DEF-012 | Ejaan pesan validasi | `/login` | Kata baku "silakan" | Pesan memakai "Silahkan masukkan ..." | Low | P3 | Selesai (dilihat langsung; bukti `../04-manual-testing/bukti/BB-009-login-form-kosong.jpg`) |
 
 Catatan: versi WordPress tercatat 6.8.13 (profil, 30 Nov). Apakah versi itu usang belum diverifikasi; cek halaman rilis WordPress sebelum dimasukkan sebagai defect.

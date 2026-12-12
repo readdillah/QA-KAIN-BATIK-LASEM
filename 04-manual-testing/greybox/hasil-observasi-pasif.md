@@ -19,5 +19,8 @@ Waktu: 12 Des 2026 · Sumber: HTML dan respons halaman publik lewat browser (tan
 - Pencarian memakai GET `/?s=`; tidak ada status error pada kata kunci tidak ditemukan (HTTP 200).
 - Halaman `/login?action=reset-password` ada (tautan lupa password).
 
+## Alur tambah-ke-keranjang (dari kode jcart.js)
+Tombol tambah memanggil `add(form)`: AJAX (jQuery) mengirim `form.serialize()` plus nama tombol; respons server berupa HTML keranjang yang langsung dimasukkan ke kontainer. Perubahan jumlah memakai AJAX `jcartUpdate` dengan `itemId`, `itemQty`, `jcartToken` (tertunda 1 detik setelah ketikan terakhir). Alat pemantau jaringan di sesi ini tidak menangkap permintaan XHR tersebut, jadi URL dan isi respons aktualnya **belum terverifikasi**; harus diambil di DevTools → Network oleh anggota dengan browser biasa (sekaligus bahan DEF-010).
+
 ## Status
 Observasi struktur: selesai. Test case grey-box yang butuh pengiriman form, pemantauan cookie sesi setelah login, dan analisis request ongkir: **Not Run**.
